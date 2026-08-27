@@ -1,7 +1,7 @@
 /**
  * Entrée du programme.
  *
- * @author Justin Gervais
+ * @author justin Gervais
  */
 
 void main() {
